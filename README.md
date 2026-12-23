@@ -49,6 +49,8 @@ WITH DHCP SNOOPING:
 
 ## 🗺️ Topology
 
+![Network topology](images/topology.png)
+
 ```
                     ┌─────────────────────┐
                     │   2950-24 Switch1   │
@@ -271,3 +273,23 @@ Total number of bindings: 4
 ---
 
 *Part of CCNA 200-301 exam preparation — covering domain: Infrastructure Security (Network Security Fundamentals).*
+
+---
+
+## 📸 Screenshots
+
+**Switch DHCP snooping**
+
+![Switch DHCP snooping](images/01-switch-dhcp-snooping.png)
+
+**Switch DHCP snooping binding**
+
+![Switch DHCP snooping binding](images/02-switch-dhcp-snooping-binding.png)
+
+**Switch DHCP snooping status**
+
+![Switch DHCP snooping status](images/03-switch-dhcp-snooping-status.png)
+
+**Switch DHCP snooping database**
+
+![Switch DHCP snooping database](images/04-switch-dhcp-snooping-database.png)
